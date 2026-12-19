@@ -1,5 +1,6 @@
 # The 15:1 Magic State Distillation Factory
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1ydz1dPeZZ_11SXjkln8QadTtIflHUUkI#scrollTo=EwfyFqn90dCR)
+
 One often has to account for the action of non-Clifford gates via something like magic state distillation, which we study in this repository.  We do so using the 15:1 distillation circuit that utilizes the [[15,1,3]] Punctured Reed Muller Code.  This code has a transversal $T$ gate, which we combine with the fact that $T$ and $Z$ commute to study in stim.  This enables a quick study of the extent to which it makes magic states subjected to dephasing noise less noisy.  We then study more intricate noise models in cirq.
 
 ---
